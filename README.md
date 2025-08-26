@@ -1,2 +1,2 @@
-# Quiz
-this is a online quiz system 
+# BMI CALCULATOR
+You can Calculate Your BMI Here.
